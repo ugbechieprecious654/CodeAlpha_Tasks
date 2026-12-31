@@ -1,4 +1,4 @@
-# CodeAlpha-Python-Internship
+# CodeAlpha_Tasks
 
 Python projects completed for the CodeAlpha internship.
 
